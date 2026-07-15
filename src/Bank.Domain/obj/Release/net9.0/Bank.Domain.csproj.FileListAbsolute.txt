@@ -1,0 +1,11 @@
+/Users/neerajramautar/Downloads/WithdrawalApi-main/src/Bank.Domain/bin/Release/net9.0/Bank.Domain.deps.json
+/Users/neerajramautar/Downloads/WithdrawalApi-main/src/Bank.Domain/bin/Release/net9.0/Bank.Domain.dll
+/Users/neerajramautar/Downloads/WithdrawalApi-main/src/Bank.Domain/bin/Release/net9.0/Bank.Domain.pdb
+/Users/neerajramautar/Downloads/WithdrawalApi-main/src/Bank.Domain/obj/Release/net9.0/Bank.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/neerajramautar/Downloads/WithdrawalApi-main/src/Bank.Domain/obj/Release/net9.0/Bank.Domain.AssemblyInfoInputs.cache
+/Users/neerajramautar/Downloads/WithdrawalApi-main/src/Bank.Domain/obj/Release/net9.0/Bank.Domain.AssemblyInfo.cs
+/Users/neerajramautar/Downloads/WithdrawalApi-main/src/Bank.Domain/obj/Release/net9.0/Bank.Domain.csproj.CoreCompileInputs.cache
+/Users/neerajramautar/Downloads/WithdrawalApi-main/src/Bank.Domain/obj/Release/net9.0/Bank.Domain.dll
+/Users/neerajramautar/Downloads/WithdrawalApi-main/src/Bank.Domain/obj/Release/net9.0/refint/Bank.Domain.dll
+/Users/neerajramautar/Downloads/WithdrawalApi-main/src/Bank.Domain/obj/Release/net9.0/Bank.Domain.pdb
+/Users/neerajramautar/Downloads/WithdrawalApi-main/src/Bank.Domain/obj/Release/net9.0/ref/Bank.Domain.dll
